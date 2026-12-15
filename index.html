@@ -259,16 +259,21 @@ const HX=u=>'https://images.higgs.ai/?default=1&output=webp&url='+encodeURICompo
 const ART=/*ART*/{"cautionary-bloom": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_090400_76b6c330-8f70-4c36-835d-34f2bb31b76c.png", "mesa-hours": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_090438_64a26b3b-b0ef-47e6-90e6-d972bca28c84.png", "slow-orbit": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_090504_0e399c06-9148-4e0c-bbd5-5535103f5ca0.png", "third-summer": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_090544_acb269ad-4031-4c64-8d4b-ab755b86cec1.png", "profile-in-grey": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_091343_6b4e429d-c76b-47ba-b24a-32e075a56f13.png", "kaleido": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_090724_281119a3-bfb3-43e1-b1d9-115c6464875b.png", "night-swim": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_090751_d9ffd9d8-0b0c-4024-b6a5-b6eb642138a0.png", "soft-machines": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_090846_980d0c2a-fb8e-4042-b673-c450a322bbbd.png", "field-recordings": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_091235_e3b77c94-f495-40b5-b2bb-949a99ba064a.png", "red-room": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_091006_ee5809cd-2a07-4a43-b98a-09c8250bb061.png", "static-bloom": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_091037_9f5d0ca4-8c4a-4348-85da-85a2153b2c61.png", "salt-arcade": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261130_091108_3bedfa0b-da92-44d1-88ea-c2f3a8693981.png"}/*ART*/;
 // [slug, artist, title, year, colour, grade, price, first track]
 const A=[
- ['madman-across-the-water','Elton John','Madman Across the Water',1971,'#1f3b6e','','','Tiny Dancer'],
- ['lake-shore-drive','Aliotta Haynes Jeremiah','Lake Shore Drive',1971,'#e9e2d0','','','Lake Shore Drive'],
- ['coastal-grooves','Blood Orange','Coastal Grooves','','#c9793a','','','Champagne Coast'],
- ['the-divine-feminine','Mac Miller','The Divine Feminine',2016,'#d9b8a0','','','God Is Fair, Sexy Nasty'],
- ['igor','Tyler, The Creator','IGOR',2019,'#f08fb4','','','Are We Still Friends?'],
- ['gemini','Macklemore','GEMINI','','#2f6fa3','','','Good Old Days'],
- ['7','Beach House','7',2018,'#bcc8d6','','','Lemon Glow']
+ ['cautionary-bloom','Odessa Vale','Cautionary Bloom',2017,'#f2d312','VG+',30,'Moth Season'],
+ ['salt-arcade','The Paper Moths','Salt Arcade',2011,'#d8ccb0','NM',26,'Low Tide Hymn'],
+ ['mesa-hours','Lumen Kato','Mesa Hours',2019,'#2c8c84','NM',28,'Dry Lightning'],
+ ['slow-orbit','Wren Halloway','Slow Orbit',2021,'#e7c2c3','M',34,'Apogee'],
+ ['third-summer','Kid Meridian','Third Summer',2016,'#ee4f4d','VG+',24,'Blue Jacket'],
+ ['profile-in-grey','Imani Rhodes','Profile in Grey',2014,'#18181a','NM',32,'Upturned'],
+ ['kaleido','Sable Arcade','Kaleido',2009,'#d65f2a','VG',19,'Diamond Eyes'],
+ ['night-swim','Nova Tern','Night Swim',2022,'#222a6c','M',36,'Portal'],
+ ['soft-machines','Halcyon Dept','Soft Machines',2018,'#d61f5b','NM',27,'Bloomfilter'],
+ ['field-recordings','Marlo Finch','Field Recordings',2013,'#b6995c','VG+',22,'Bare Tree'],
+ ['red-room','Ottoline','Red Room',2020,'#c5141d','NM',29,'Eyes Closed'],
+ ['static-bloom','Glass Canyon','Static Bloom',2015,'#0d0d0f','VG+',25,'Carrier Wave']
 ].map(a=>({slug:a[0],artist:a[1],title:a[2],year:a[3],c:a[4],grade:a[5],price:a[6],track:a[7],art:true}));
 // extra shelf stock with generated sleeves
-const X=[];
+const X='Harbour Lights|Tessa Quill|#3d6b8e;Paper Planets|Moss & Ivory|#8a9a5b;Good Static|Rue Calder|#e08a2e;Lowlands|The Fennel Club|#5c4a3d;Undertow|Mira Sol|#1f4e5f;Golden Hour Tapes|Bo Lindqvist|#d9a441;After the Parade|June Okafor|#b23a48;Small Engines|Pilot Year|#6c757d;Velvet Static|Anouk Vey|#6a3d9a;Northern Rooms|Hollis Park|#3a5a40;Saltwater Hymns|Dune Choir|#7fb7be;Plain Language|Ada Brandt|#e9e2d0;Long Division|Kestrel Hours|#c1440e;Second Light|Yuki Marrow|#f0a6ca;Night Buses|Tom Ferrant|#14213d;Green Room|Sunday Static|#2a9d8f;Loose Change|Petra Vale|#9c6644;Halfway Houses|The Quiet Sea|#577590;Tangerine Sky|Lola Beck|#f3722c;Open Windows|Arlo Senn|#a7c957;Minor Planets|Odd Numbers|#4a4e69;Paper Tigers|Ines Roux|#e63946;Slow Dissolve|Hana Whit|#cdb4db;Bright Corners|Field Day|#ffb703;Cold Harbour|Elias Rook|#264653;Sugar Glass|Mono Lake|#ff8fab;The Long Way|Cass Arden|#606c38;Quiet Riot Act|Vera Lune|#22223b;Tin Roof|Delta Fold|#bc6c25;Swimmers|Oslo Fern|#48cae4;Homecoming|Nell Travers|#7f5539;Parallels|Atlas Minor|#e5e5e5'.split(';').map((s,i)=>{const[t,a,c]=s.split('|');return{slug:'x'+i,title:t,artist:a,c,year:1998+i%26,grade:['VG+','NM','VG','M'][i%4],price:14+(i*7)%23,track:['Side A','Intro','Overture','Part One'][i%4]}});
 const lum=h=>{const n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return(.299*r+.587*g+.114*b)/255};
 const shade=(h,k)=>{const n=parseInt(h.slice(1),16);const f=v=>Math.max(0,Math.min(255,Math.round(k<0?v*(1+k):v+(255-v)*k)));return'#'+[n>>16,n>>8&255,n&255].map(v=>f(v).toString(16).padStart(2,'0')).join('')};
 function gen(a,i){ // generated sleeve as inline SVG
@@ -331,7 +336,7 @@ function pull(i){
  const a=ALL[i],prev=open;stop();
  if(prev>=0)spines[prev].classList.remove('out');
  open=i;spines[i].classList.add('out');tip.classList.remove('on');
- $('#sleeveImg').src=a.img;$('#pImg').src=a.img;$('#iArtist').textContent=a.artist;$('#iTitle').textContent=a.title;$('#iMeta').textContent=[a.year].filter(Boolean).join(' · ');$('#pTitle').textContent=`${a.title} · ${a.artist}`;$('#pTrack').textContent=a.track;
+ $('#sleeveImg').src=a.img;$('#pImg').src=a.img;$('#iArtist').textContent=a.artist;$('#iTitle').textContent=a.title;$('#iMeta').textContent=`${a.grade} · LP · €${a.price} · ${a.year}`;$('#pTitle').textContent=`${a.title} · ${a.artist}`;$('#pTrack').textContent=a.track;
  disc.style.setProperty('--lab',a.dark?shade(a.c,.35):shade(a.c,-.1));
  setTint(a);room.classList.add('is-open');room.classList.remove('is-out');
  $('#mShelf').setAttribute('aria-pressed','true');$('#mWall').setAttribute('aria-pressed','false');
